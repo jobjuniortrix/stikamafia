@@ -172,5 +172,3 @@ WhatsApp and CTA clicks use labels including `hero_whatsapp`, `nav_whatsapp`, `m
 - [ ] Android, iPhone and desktop testing on the production URL
 
 The site is ready as a functional demo and handover package. Do not publish it as final until the pending assets and verified business details are supplied.
-#   s t i k a m a f i a  
- 
