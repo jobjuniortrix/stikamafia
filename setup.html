@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Pre-launch Setup | StikaMafia</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .setup-hero { padding: 72px 0 36px; border-bottom: 1px solid rgba(248,245,228,.16); }
+    .setup-hero h1 { font-size: clamp(3.5rem, 9vw, 7rem); margin: 8px 0 0; }
+    .setup-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; padding: 40px 0 70px; }
+    .setup-card { min-width: 0; border: 1px solid rgba(248,245,228,.18); border-radius: 22px; padding: 24px; background: #0b0b09; }
+    .setup-card h2 { font-family: var(--font-display); color: var(--olive-light); font-size: 1.8rem; margin: 0 0 10px; }
+    .setup-card p, .setup-card li { color: #d7d5c8; }
+    .setup-card code { color: var(--cream); background: rgba(248,245,228,.08); padding: 2px 6px; border-radius: 6px; }
+    .status { display: inline-flex; font: 700 .72rem/1 var(--font-body); letter-spacing: .09em; text-transform: uppercase; color: #000; background: var(--olive-light); padding: 7px 10px; border-radius: 999px; margin-bottom: 14px; }
+    .status--pending { background: #f0c674; }
+    .setup-wide { grid-column: 1 / -1; }
+    pre { overflow-x: auto; background: #000; border: 1px solid rgba(248,245,228,.18); border-radius: 14px; padding: 18px; color: #d7d5c8; }
+    @media (max-width: 760px) { .setup-grid { grid-template-columns: 1fr; } .setup-wide { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header site-header--simple">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="StikaMafia home"><img src="/assets/stikamafia-logo.svg" alt="StikaMafia" width="440" height="120"></a>
+      <a class="btn btn--small btn--primary" href="/">BACK TO SITE</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="setup-hero"><div class="container"><span class="eyebrow">DEVELOPER HANDOVER</span><h1>PRE-LAUNCH SETUP</h1><p class="lead">The site works as a complete demo. These items must be supplied or verified before it goes live.</p></div></section>
+    <section class="container setup-grid">
+      <article class="setup-card"><span class="status status--done">Updated</span><h2>Logos</h2><p>The updated <code>assets/stikamafia-logo.svg</code> and <code>assets/plugshop-logo.svg</code> files are installed across the header, footer and supporting pages.</p></article>
+      <article class="setup-card"><span class="status status--pending">Needs assets</span><h2>Real product photos</h2><p>The hero, custom stickers, business branding, event stickers, reseller, sticker-sheets, laptop, phone-case, branded-packaging, event-print and fabric-apparel work samples now use supplied project photographs. Replace the remaining concept JPGs in <code>assets/</code> with approved StikaMafia photographs, then run <code>python build_assets.py</code>.</p></article>
+      <article class="setup-card" id="links"><span class="status status--done">Configured</span><h2>Social and review links</h2><p>Facebook, Instagram, TikTok, WhatsApp Channel and Google Business Profile review links are configured in <code>config.json → links</code>. Update those URLs there if the accounts change.</p></article>
+      <article class="setup-card"><span class="status status--done">Configured</span><h2>Google Maps pin</h2><p>The PlugShop Google Maps location is configured. Business hours are not displayed because they have not been confirmed.</p></article>
+      <article class="setup-card"><span class="status">Working in demo</span><h2>Lead capture</h2><p>Leads validate, de-duplicate and save to <code>data/leads.db</code>. Configure <code>leadWebhookUrl</code> or the SMTP block for production delivery. Set <code>ADMIN_TOKEN</code> and open <a href="/admin">/admin</a> to view or export leads.</p></article>
+      <article class="setup-card"><span class="status">Working in demo</span><h2>WhatsApp and analytics</h2><p>Every category opens a source-specific prefilled message to 254714929896. Clicks are saved locally; add <code>gaMeasurementId</code> and <code>googleSiteVerification</code> in <code>config.json</code> for GA4 and Search Console.</p></article>
+      <article class="setup-card"><span class="status status--pending">Needs approval</span><h2>Reviews and prices</h2><p>Publish only genuine, approved reviews. Confirm the four guide prices and quotation rules before launch. No testimonials, discounts, stock claims or turnaround promises have been invented.</p></article>
+      <article class="setup-card"><span class="status status--pending">Needs deployment</span><h2>Domain, HTTPS and storage</h2><p>Confirm the registered <code>.co.ke</code> domain, deploy behind HTTPS, secure <code>data/leads.db</code>, configure backups and test Android, iPhone and desktop.</p></article>
+      <article class="setup-card setup-wide"><span class="status">Developer quick start</span><h2>Run locally</h2><p>In PowerShell, from the project directory:</p><pre>python server.py
+# open http://localhost:3000</pre><p>To enable the protected admin dashboard, set <code>ADMIN_TOKEN</code> before starting the server:</p><pre>$env:ADMIN_TOKEN = "replace-with-a-long-random-token"
+python server.py
+# then visit /admin</pre><p>See <a href="/README.md">README.md</a> for endpoints, environment variables, the acceptance checklist and deployment notes. Download the print-ready QR asset: <a href="/assets/whatsapp-qr-print.pdf" download>PDF</a> · <a href="/assets/whatsapp-qr-lockup.png" download>PNG</a>.</p></article>
+    </section>
+  </main>
+  <footer class="simple-footer"><div class="container">© <span class="js-year">2026</span> StikaMafia × PlugShop. Built in Kenya. Made for creative expression.</div></footer>
+  <script src="/config.js"></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

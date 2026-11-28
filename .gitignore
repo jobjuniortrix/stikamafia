@@ -1,0 +1,6 @@
+.github/
+data/
+.venv/
+__pycache__/
+.env
+*.db

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="StikaMafia icon">
+  <rect width="64" height="64" rx="14" fill="#000000"/>
+  <path d="M9 8h35l5 9-6 8 9 12-8 19H9l5-16 11-10-12-10z" fill="#556B2F" stroke="#F8F5E4" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M27 18l-8 16h10l-5 15 16-21h-10l5-10z" fill="#F8F5E4"/>
+</svg>

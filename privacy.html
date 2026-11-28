@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Privacy Notice | StikaMafia</title>
+  <meta name="description" content="Draft privacy notice for StikaMafia quotation inquiries. Review and replace placeholders before launch.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .simple-hero { padding: 72px 0 36px; border-bottom: 1px solid rgba(248,245,228,.16); }
+    .simple-hero h1 { font-size: clamp(3.5rem, 9vw, 7rem); margin: 10px 0 0; }
+    .simple-content { padding: 44px 0 90px; max-width: 820px; }
+    .simple-content h2 { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); margin: 44px 0 12px; color: var(--olive-light); }
+    .simple-content p, .simple-content li { color: #d7d5c8; font-size: 1.02rem; }
+    .simple-content ul { padding-left: 22px; }
+    .simple-content li + li { margin-top: 8px; }
+    .draft-note { border: 1px solid var(--olive); background: rgba(85,107,47,.14); padding: 18px 20px; border-radius: 18px; color: var(--cream); }
+    .simple-footer { border-top: 1px solid rgba(248,245,228,.14); padding: 24px 0 42px; color: #aaa99e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header site-header--simple">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="StikaMafia home"><img src="/assets/stikamafia-logo.svg" alt="StikaMafia" width="440" height="120"></a>
+      <a class="btn btn--small btn--primary" href="/">BACK TO SITE</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="simple-hero"><div class="container"><span class="eyebrow">LEGAL / DRAFT</span><h1>PRIVACY NOTICE</h1></div></section>
+    <article class="simple-content container">
+      <p class="draft-note"><strong>Pre-launch draft:</strong> this notice describes the inquiry form in the current demo. Replace the placeholders, confirm the production data destination and retention period, and have the notice approved before publishing.</p>
+      <p><strong>Last updated:</strong> 27 November 2026.</p>
+      <h2>Who we are</h2>
+      <p>StikaMafia is a creative brand under PlugShop, based in Embu, Kenya. For privacy questions, contact us on WhatsApp at <a href="https://wa.me/254714929896?text=Hello%20StikaMafia%2C%20I%20have%20a%20privacy%20question.">0714 929 896</a>. A dedicated privacy email should be supplied before launch.</p>
+      <h2>What we collect</h2>
+      <p>When you request a quotation, the form collects your name, WhatsApp number, service required, estimated quantity, project description, preferred contact method and consent. It also records the submission date and time, referring page, UTM campaign fields where present, and a technical user-agent string. The current demo does not store your IP address with the lead.</p>
+      <h2>Why we collect it</h2>
+      <p>We use the information to respond to your inquiry, prepare a quotation, communicate about the project and keep a record of the request. Consent is required before submission. We do not use these details for unrelated marketing unless you explicitly ask us to.</p>
+      <h2>Where inquiries are stored</h2>
+      <p>In this workspace, submissions are stored in a local SQLite database at <code>data/leads.db</code>. Before launch, configure a production database or an email/webhook destination in <code>config.json</code> or environment variables, restrict access to exported data, and update this notice to name the actual destination and processor.</p>
+      <h2>Third parties</h2>
+      <ul>
+        <li><strong>WhatsApp:</strong> the optional continuation button opens WhatsApp and shares the message you choose to send. WhatsApp's own privacy terms then apply.</li>
+        <li><strong>Analytics:</strong> Google Analytics 4 is disabled until a measurement ID is configured. Local, non-identifying button-click events are recorded for conversion measurement.</li>
+        <li><strong>Maps:</strong> directions open Google Maps when you choose the location link.</li>
+      </ul>
+      <h2>Retention and your choices</h2>
+      <p>Set and document a production retention period before launch. You may ask to access, correct or delete an inquiry by contacting us on the number above. We may need to keep a minimal record where required for an active order or accounting.</p>
+      <h2>Security</h2>
+      <p>The site is designed for HTTPS deployment, validates requests server-side, rate-limits submissions and restricts the admin lead view with a token. Production hosting, backups, access control and domain security still need to be configured and tested.</p>
+      <h2>Children</h2>
+      <p>The inquiry form is intended for people placing business, event or personal sticker orders. It is not directed to children under 13.</p>
+      <h2>Changes</h2>
+      <p>We may update this notice as the business and its systems change. The latest version will always be available at this address.</p>
+    </article>
+  </main>
+  <footer class="simple-footer"><div class="container">© <span class="js-year">2026</span> StikaMafia × PlugShop. Built in Kenya. Made for creative expression.</div></footer>
+  <script src="/config.js"></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

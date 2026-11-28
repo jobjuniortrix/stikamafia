@@ -1,0 +1,54 @@
+{
+  "hero-stickers.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "product-business.jpg": {
+    "width": 768,
+    "height": 1024
+  },
+  "product-custom.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "product-events.jpg": {
+    "width": 1024,
+    "height": 1024
+  },
+  "product-reseller.jpg": {
+    "width": 1024,
+    "height": 1024
+  },
+  "work-bottles.jpg": {
+    "width": 768,
+    "height": 1024
+  },
+  "work-branding.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "work-events.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "work-laptop.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "work-sheets.jpg": {
+    "width": 1020,
+    "height": 768
+  },
+  "product-events-v2.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "product-reseller-v2.jpg": {
+    "width": 768,
+    "height": 1020
+  },
+  "work-fabric.jpg": {
+    "width": 768,
+    "height": 1020
+  }
+}
