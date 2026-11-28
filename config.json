@@ -25,10 +25,10 @@
   "smtp": {
     "host": "",
     "port": 587,
-    "username": "",
-    "password": "",
+    "username": "admin",
+    "password": "123456789",
     "from": "",
     "to": ""
   },
-  "adminToken": ""
+  "adminToken": "pat_c938249e4bbca00c97838d070fa0e276a57533a96e93d1c68784cf26b60c9742"
 }
