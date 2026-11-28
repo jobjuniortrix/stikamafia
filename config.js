@@ -1,7 +1,7 @@
 /* Static fallback for opening index.html directly. The Python server overrides this file
    with the public fields from config.json. Never put private keys in this file. */
 window.STIKAMAFIA_CONFIG = {
-  siteUrl: 'https://stikamafia.co.ke',
+  siteUrl: 'https://stikamafia.onrender.com/',
   gaMeasurementId: '',
   whatsappNumber: '254714929896',
   business: {
